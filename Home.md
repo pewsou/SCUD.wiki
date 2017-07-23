@@ -11,4 +11,4 @@ Version 0.1.1 (Alpha) is available.
 
 **A**: Nothing but passing them along the rout. The developer is responsible for allocation, destruction and other forms of management of these objects.
 
-Coming soon: more documentation
+**Coming soon**: more documentation
