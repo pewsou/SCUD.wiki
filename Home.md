@@ -10,3 +10,5 @@ Version 0.1.1 (Alpha) is available.
 **Q**: What Scud does with my data objects?
 
 **A**: Nothing but passing them along the rout. The developer is responsible for allocation, destruction and other forms of management of these objects.
+
+Coming soon: more documentation
