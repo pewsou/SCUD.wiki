@@ -1,4 +1,4 @@
-Welcome to SCUD - the toolkit implementing Generalized Processor Sharing paradigm. 
+Welcome to SCUD - the toolkit implementing _Generalized Processor Sharing_ paradigm. 
 This software provides building blocks for routing chain of custom defined objects. The blocks include but not limited to: generalized Queue, Dropper (filter) and Scheduler. Combining these entities one can insert his data objects into FIFO containers and then select some container each time and pull data object. Objects may be dropped (filtered out). 
 
 Version 0.1.1 (Alpha) is available.
