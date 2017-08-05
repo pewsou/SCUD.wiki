@@ -3,3 +3,9 @@ C++ version does not have any non-standard external dependency. It is self-conta
 
 Memory Allocations:
 There are no explicit dynamic memory allocations
+
+Thread-spawning:
+No threads spawned.
+
+Thread safety:
+all method calls are thread safe.
