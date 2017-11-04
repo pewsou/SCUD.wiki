@@ -8,4 +8,4 @@ Thread-spawning:
 No threads spawned.
 
 Thread safety:
-all method calls are thread safe.
+all API method calls are thread safe.
